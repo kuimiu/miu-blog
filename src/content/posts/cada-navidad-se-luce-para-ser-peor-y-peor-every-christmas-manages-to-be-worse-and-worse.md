@@ -1,7 +1,7 @@
 ---
 title: Cada navidad se luce para ser peor y peor /Every Christmas manages to be worse and worse.
 date: 22/12/2026
-category: 日記⚠️
+category: Diario 日記⚠️
 image: /images/1000107020.jpg
 summary: 日記
 ---
