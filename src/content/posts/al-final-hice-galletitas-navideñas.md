@@ -1,7 +1,7 @@
 ---
 title: Al final hice galletitas navideñas
 date: 23-12-2026
-category: 日記
+category: Diario 日記
 image: /images/1000107173.jpg
 summary: Cookies
 ---
