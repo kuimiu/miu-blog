@@ -1,7 +1,7 @@
 ---
-title: Hola,
+title: Este es Onix mi gatito/これはうちの猫のオニクスです。
 date: 2026-12-25
-category: Gatos
+category: Gatos/猫
 image: /images/1000107498.jpg
 summary: Onix
 ---
