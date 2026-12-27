@@ -1,7 +1,7 @@
 ---
 title: Flores de mi jardín que estan hermosas/ Flowers from my garden that are beautiful
-date: 2026-12-27
-category: Plants photo
+date: 27-12-2026
+category: Plants photos
 image: /images/1000108075.jpg
 summary: Flowers
 ---
