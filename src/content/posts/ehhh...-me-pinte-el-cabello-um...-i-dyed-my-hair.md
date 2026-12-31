@@ -1,7 +1,7 @@
 ---
 title: Ehhh... Me pinte el cabello/Um... I dyed my hair.
 date: 30-12-2026
-category: 日記 Diario⚠️
+category: Diario 日記 ⚠️
 image: /images/1000108546.jpg
 summary: Dye
 ---
